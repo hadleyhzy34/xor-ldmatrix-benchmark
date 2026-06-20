@@ -1,0 +1,9 @@
+build/
+.cache/
+*.o
+*.a
+*.so
+*.d
+*.cubin
+*.fatbin
+*.ptx
